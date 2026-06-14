@@ -1,0 +1,22 @@
+{
+  "name": "giftlink-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node app.js",
+    "import:gifts": "node seed/importGifts.js",
+    "verify:import": "node seed/verifyImportWithMemoryMongo.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.12.0",
+    "natural": "^8.0.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.2.0"
+  }
+}

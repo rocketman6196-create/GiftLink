@@ -1,0 +1,13 @@
+{
+  "name": "giftlink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GiftLink full-stack capstone project",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "node scripts/dev.mjs",
+    "start": "npm run start --prefix server",
+    "build": "npm run build --prefix client",
+    "test": "npm run test --prefix server"
+  }
+}

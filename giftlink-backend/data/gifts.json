@@ -1,0 +1,18 @@
+[
+  { "id": "gift-001", "name": "Walnut floor lamp", "category": "Decor", "condition": "Good", "description": "Warm standing lamp with linen shade.", "location": "Brooklyn, NY" },
+  { "id": "gift-002", "name": "Dining chairs", "category": "Furniture", "condition": "Fair", "description": "Two sturdy dining chairs.", "location": "Jersey City, NJ" },
+  { "id": "gift-003", "name": "Ceramic mug set", "category": "Kitchen", "condition": "Like new", "description": "Six mixed handmade mugs.", "location": "Queens, NY" },
+  { "id": "gift-004", "name": "Bookshelf", "category": "Furniture", "condition": "Good", "description": "Five-shelf bookcase.", "location": "Hoboken, NJ" },
+  { "id": "gift-005", "name": "Toaster oven", "category": "Kitchen", "condition": "Good", "description": "Compact toaster oven.", "location": "Newark, NJ" },
+  { "id": "gift-006", "name": "Throw pillows", "category": "Decor", "condition": "Like new", "description": "Four washable pillow covers.", "location": "Astoria, NY" },
+  { "id": "gift-007", "name": "Desk organizer", "category": "Office", "condition": "Good", "description": "Bamboo desk organizer.", "location": "Brooklyn, NY" },
+  { "id": "gift-008", "name": "Table mirror", "category": "Decor", "condition": "Fair", "description": "Small vanity mirror.", "location": "Queens, NY" },
+  { "id": "gift-009", "name": "Storage bins", "category": "Home", "condition": "Good", "description": "Three clear storage bins.", "location": "Manhattan, NY" },
+  { "id": "gift-010", "name": "Coffee table", "category": "Furniture", "condition": "Fair", "description": "Low wood coffee table.", "location": "Brooklyn, NY" },
+  { "id": "gift-011", "name": "Blender", "category": "Kitchen", "condition": "Good", "description": "Working countertop blender.", "location": "Jersey City, NJ" },
+  { "id": "gift-012", "name": "Wall art", "category": "Decor", "condition": "Like new", "description": "Framed print set.", "location": "Hoboken, NJ" },
+  { "id": "gift-013", "name": "Area rug", "category": "Home", "condition": "Good", "description": "Small patterned area rug.", "location": "Queens, NY" },
+  { "id": "gift-014", "name": "Desk chair", "category": "Furniture", "condition": "Good", "description": "Rolling desk chair.", "location": "Manhattan, NY" },
+  { "id": "gift-015", "name": "Cookware set", "category": "Kitchen", "condition": "Fair", "description": "Assorted pans and lids.", "location": "Brooklyn, NY" },
+  { "id": "gift-016", "name": "Plant pots", "category": "Garden", "condition": "Good", "description": "Five ceramic plant pots.", "location": "Astoria, NY" }
+]
